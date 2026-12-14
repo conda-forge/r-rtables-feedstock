@@ -3,7 +3,7 @@
 
 package:
   name: r-rtables
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4aebd003ea446fcd011268e6416ae8f15dc6bdc30ef7b3892d2c12d252a14187
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
